@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey there, I'm Dicnet909
 
-<!--
-**Dicnet909/Dicnet909** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Probably reading docs. Site reliability engineer.
 
-Here are some ideas to get you started:
+> Network engineer | Kotlin & Android. Enjoys rock climbing and podcasts.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🧪 Exploring distributed systems
+- 📍 Around Houston, USA
+- 🔨 Building a tool that scratches my own itch
+- 🔭 Currently building an open-source library
+- 🗣️ Speaks Japanese, Estonian & a bit of Spanish
+- 🎯 Interested in CSS and developer tooling
+- Speaks Slovak, Greek & a bit of Ukrainian
+- CSS
+- developer tooling
+- Linux
+- Big on violin
+- Always up for a good book recommendation
+
+_Always happy to talk shop._
